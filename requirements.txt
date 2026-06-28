@@ -1,0 +1,9 @@
+# face-recognition-organizer -- runtime dependencies (all run locally, offline)
+insightface>=0.7.3
+onnxruntime>=1.16        # CPU runtime for the buffalo_l model (no GPU needed)
+opencv-python>=4.8
+imagehash>=4.3           # perceptual hash for near-duplicate detection
+Pillow>=10.0             # decoding + EXIF
+numpy>=1.24
+scikit-learn>=1.3        # DBSCAN / AgglomerativeClustering (cosine)
+# pillow-heif>=0.13       # uncomment to read iPhone .heic photos

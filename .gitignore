@@ -1,0 +1,31 @@
+# NEVER commit any real data: photos, face crops, embeddings, identities, manifests
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.heic
+*.mov
+*.mp4
+*.npy
+embeddings.npy
+faces.csv
+manifest.csv
+_work/
+fo_work/
+face_chunks/
+Fotos/
+Pessoas/
+demo_out/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.venv-img/
+*.egg-info/
+.pytest_cache/
+
+# insightface model cache (downloaded locally, not redistributed)
+.insightface/
+~/.insightface/
